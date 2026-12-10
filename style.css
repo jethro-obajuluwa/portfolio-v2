@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background-color: #0d0d0f;
+  color: #e8e8ea;
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+}
+h1,
+h2,
+h3 {
+  font-family: "Syne", sans-serif;
+  color: white;
+}
