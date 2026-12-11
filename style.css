@@ -260,6 +260,24 @@ section {
   box-shadow: 0 6px 20px rgba(47, 111, 228, 0.4);
 }
 
+/* menu button and checkbox: hidden on desktop */
+.menu-toggle {
+  display: none;
+}
+.menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
 /* ---------- HOME ---------- */
 #home {
   padding: 80px 0 60px;
@@ -557,40 +575,136 @@ h1 span {
 
 /* ---------- PHONES AND SMALL SCREENS ---------- */
 @media (max-width: 900px) {
+  /* left card: only the logo and the name show */
   .profile {
-    position: static;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 60;
     width: auto;
+    height: 64px;
     max-height: none;
-    margin: 16px;
+    margin: 0;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    border-radius: 0;
+    overflow: visible;
   }
-  .profile-img {
-    height: 320px;
+  .profile-img,
+  .profile-info,
+  .socials,
+  .profile .btn {
+    display: none;
   }
+  .brand-logo {
+    width: 34px;
+    height: 34px;
+  }
+  .brand-name {
+    font-size: 14px;
+    line-height: 1.1;
+  }
+
+  /* make room under the fixed top bar */
   .content {
     margin-left: 0;
-    padding: 16px;
-  }
-  .topbar {
-    position: static;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-    margin: 0;
-    padding: 0;
-    background: none;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
+    padding: 80px 16px 16px;
   }
   html {
-    scroll-padding-top: 0;
+    scroll-padding-top: 80px;
   }
+  #home {
+    padding: 40px 0;
+  }
+
+  /* top bar: Let's Talk and the menu button on the right */
+  .topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    height: 64px;
+    margin: 0;
+    padding: 0 16px;
+    box-sizing: border-box;
+    justify-content: flex-end;
+    gap: 10px;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    animation: fadeIn 0.8s ease both;
+  }
+  .talk-btn,
+  .menu-btn {
+    position: relative;
+    z-index: 1;
+  }
+  .talk-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+  .menu-btn {
+    display: flex;
+  }
+  .menu-toggle:checked ~ .menu-btn i::before {
+    content: "\f00d";
+  }
+
+  /* full-screen menu, sitting behind the Let's Talk button */
   .topnav {
-    max-width: 100%;
-    overflow-x: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: none;
+    overflow: visible;
+    background-color: rgba(13, 13, 15, 0.97);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
   }
-  .nav-link {
+  .menu-toggle:checked ~ .topnav {
+    opacity: 1;
+    visibility: visible;
+  }
+  .topnav .nav-link {
+    font-family: "Syne", sans-serif;
+    font-size: 28px;
+    padding: 10px 28px;
+    color: #c8c8d0;
     white-space: nowrap;
   }
+  .menu-toggle:checked ~ .topnav .nav-link {
+    animation: fadeUp 0.5s ease both;
+  }
+  .topnav .nav-link:nth-child(1) {
+    animation-delay: 0.05s;
+  }
+  .topnav .nav-link:nth-child(2) {
+    animation-delay: 0.1s;
+  }
+  .topnav .nav-link:nth-child(3) {
+    animation-delay: 0.15s;
+  }
+  .topnav .nav-link:nth-child(4) {
+    animation-delay: 0.2s;
+  }
+  .topnav .nav-link:nth-child(5) {
+    animation-delay: 0.25s;
+  }
+  body:has(.menu-toggle:checked) {
+    overflow: hidden;
+  }
+
   h1 {
     font-size: 38px;
   }
