@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jethro Obajuluwa| Frontend Developer</title>
+    <title>Jethro Obajuluwa | Frontend Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,6 +16,309 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Hello</h1>
+    <!-- LEFT PROFILE CARD -->
+    <aside class="profile">
+      <a href="#home" class="brand" aria-label="Back to top">
+        <img src="image/logo.svg" alt="" class="brand-logo" />
+        <span class="brand-name">Jethro<br />Dev.</span>
+      </a>
+      <img
+        src="image/mypic.jpeg"
+        alt="Portrait of Jethro"
+        class="profile-img" />
+      <div class="profile-info">
+        <p class="label">Specialization:</p>
+        <p class="value">Frontend Developer</p>
+        <p class="label">Based in:</p>
+        <p class="value">Lagos, Nigeria</p>
+      </div>
+      <div class="socials">
+        <a
+          href="https://github.com/jethro-obajuluwa"
+          aria-label="GitHub"
+          target="_blank"
+          rel="noopener">
+          <span class="icon-roll">
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </span>
+        </a>
+        <a href="mailto:jethroobajuluwa.dev@gmail.com" aria-label="Email">
+          <span class="icon-roll">
+            <i class="fa-solid fa-envelope"></i>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </span>
+        </a>
+        <a
+          href="https://wa.me/2349077650301"
+          aria-label="WhatsApp"
+          target="_blank"
+          rel="noopener">
+          <span class="icon-roll">
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </span>
+        </a>
+      </div>
+      <a href="#contact" class="btn btn-primary">
+        <span class="roll">
+          <span>Let's Work Together</span>
+          <span aria-hidden="true">Let's Work Together</span>
+        </span>
+      </a>
+    </aside>
+
+    <!-- RIGHT SIDE -->
+    <main class="content">
+      <header class="topbar">
+        <nav class="topnav">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#portfolio" class="nav-link">Portfolio</a>
+          <a href="#about" class="nav-link">About Me</a>
+          <a href="#resume" class="nav-link">Resume</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <a href="#contact" class="talk-btn">
+          <span class="roll">
+            <span>Let's Talk</span>
+            <span aria-hidden="true">Let's Talk</span>
+          </span>
+        </a>
+      </header>
+
+      <!-- HOME -->
+      <section id="home">
+        <p class="badge">Let's meet!</p>
+        <h1>
+          I'm Jethro Obajuluwa.<br />
+          <span>Frontend developer.</span>
+        </h1>
+        <p class="intro">
+          I build responsive, fast websites with clean code and modern design,
+          from landing pages to full business sites.
+        </p>
+        <div class="buttons">
+          <a href="#portfolio" class="btn btn-primary">
+            <span class="roll">
+              <span>My Works</span>
+              <span aria-hidden="true">My Works</span>
+            </span>
+          </a>
+          <a href="resume.pdf" class="btn btn-outline" download>
+            <span class="roll">
+              <span>Download Resume</span>
+              <span aria-hidden="true">Download Resume</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- PORTFOLIO -->
+      <section id="portfolio">
+        <p class="badge">Portfolio</p>
+        <h2>Check out my featured projects</h2>
+        <div class="projects">
+          <article class="project-card">
+            <img
+              src="image/project-1.png"
+              alt="Screenshot of my first portfolio website"
+              class="project-img" />
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Responsive</span>
+            </div>
+            <h3>My first portfolio</h3>
+            <p>
+              A dark, animated portfolio with a glass nav, a dropdown menu, and
+              a contact page, built from scratch.
+            </p>
+            <a
+              href="https://jethro-obajuluwa.github.io/My-portfolio/"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+              >View project</a
+            >
+          </article>
+          <article class="project-card">
+            <img
+              src="image/project-2.png"
+              alt="Screenshot of this portfolio"
+              class="project-img" />
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Animations</span>
+            </div>
+            <h3>This portfolio</h3>
+            <p>
+              A one-page portfolio with a fixed profile card, roll hover
+              effects, and scroll animations.
+            </p>
+            <a
+              href="https://jethro-obajuluwa.github.io/portfolio-v2/"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+              >View project</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <p class="badge">About me</p>
+        <h2>Turning designs into clean, fast websites</h2>
+        <div class="stats">
+          <div class="stat">
+            <strong>2</strong>
+            <span>Portfolios built</span>
+          </div>
+          <div class="stat">
+            <strong>3</strong>
+            <span>Core tools</span>
+          </div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Responsive layouts</span>
+          </div>
+        </div>
+        <p class="intro">
+          I'm Jethro, a frontend developer who loves turning designs into clean,
+          responsive websites. I care about the details: spacing, speed, and how
+          a page feels on a phone.
+        </p>
+        <p class="intro">
+          I'm currently leveling up my JavaScript and learning React, so I can
+          build more interactive experiences. I'm looking for opportunities to
+          build real projects and keep growing.
+        </p>
+        <div class="about-cards">
+          <div class="about-card">
+            <h3>Frontend development</h3>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Responsive</span>
+            </div>
+            <p>
+              I turn designs into working pages that look sharp on every screen.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>UI animations</h3>
+            <div class="project-tags">
+              <span>Hover effects</span>
+              <span>Transitions</span>
+            </div>
+            <p>
+              I add smooth motion that feels good without making a page heavy.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESUME -->
+      <section id="resume">
+        <p class="badge">Resume</p>
+        <h2>Education and practice</h2>
+        <h3 class="sub-heading">My education</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="years">2026 – now</span>
+            <div>
+              <h3>Complete Full-Stack Web Development Bootcamp</h3>
+              <p class="meta">Udemy, taught by Dr. Angela Yu</p>
+            </div>
+            <p>
+              Working through HTML, CSS, and JavaScript, and building projects
+              along the way.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="years">2026</span>
+            <div>
+              <h3>Portfolio website</h3>
+              <p class="meta">Personal project</p>
+            </div>
+            <p>
+              Designed and built two portfolio sites, and published them with
+              Git and GitHub Pages.
+            </p>
+          </div>
+        </div>
+        <h3 class="sub-heading">My tools</h3>
+        <div class="tools">
+          <div class="tool">
+            <i class="fa-brands fa-html5"></i>
+            <span>HTML5</span>
+          </div>
+          <div class="tool">
+            <i class="fa-brands fa-css3-alt"></i>
+            <span>CSS3</span>
+          </div>
+          <div class="tool">
+            <i class="fa-brands fa-git-alt"></i>
+            <span>Git</span>
+          </div>
+          <div class="tool">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+          </div>
+          <div class="tool">
+            <i class="fa-solid fa-code"></i>
+            <span>VS Code</span>
+          </div>
+          <div class="tool">
+            <i class="fa-brands fa-js"></i>
+            <span>JavaScript (learning)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <p class="badge">Contact</p>
+        <h2>Let's make something awesome together.</h2>
+        <p class="intro">
+          Need a frontend developer to bring your ideas to life? Tell me about
+          your project, ask for a quote, or just say hi. I'll get back to you as
+          soon as I can.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:jethroobajuluwa.dev@gmail.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="roll">
+              <span>Email me</span>
+              <span aria-hidden="true">Email me</span>
+            </span>
+          </a>
+          <a
+            href="https://wa.me/2349077650301"
+            class="contact-item"
+            target="_blank"
+            rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="roll">
+              <span>WhatsApp</span>
+              <span aria-hidden="true">WhatsApp</span>
+            </span>
+          </a>
+          <a
+            href="https://github.com/jethro-obajuluwa"
+            class="contact-item"
+            target="_blank"
+            rel="noopener">
+            <i class="fa-brands fa-github"></i>
+            <span class="roll">
+              <span>GitHub</span>
+              <span aria-hidden="true">GitHub</span>
+            </span>
+          </a>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
